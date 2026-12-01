@@ -4,121 +4,79 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#050505">
-
-<title>NIKE7 | Links Oficiais</title>
+<title>ONIKE7 | Links</title>
 
 <style>
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 body {
-    min-height: 100vh;
-    background: #050505;
-    font-family: Arial, sans-serif;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: white;
-    padding: 25px;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+  font-family: Arial, sans-serif;
+  color: white;
+  background: radial-gradient(circle at top, #102d67, #05070d 70%);
 }
 
 .container {
-    width: 100%;
-    max-width: 400px;
-    text-align: center;
+  width: 100%;
+  max-width: 430px;
+  text-align: center;
 }
 
-/* FOTO DE PERFIL */
-.perfil {
-    width: 165px;
-    height: 165px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 4px solid #087cff;
-    box-shadow: 0 0 25px #087cff90;
-    margin-bottom: 20px;
+.profile {
+  width: 170px;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #1685ff;
+  box-shadow: 0 0 25px #087bff;
 }
 
-/* NOME */
 h1 {
-    font-size: 40px;
-    font-weight: 900;
-    letter-spacing: 6px;
-    margin-bottom: 10px;
-    text-shadow: 0 0 15px #087cff;
+  font-size: 34px;
+  letter-spacing: 4px;
+  margin-bottom: 8px;
 }
 
-.subtitulo {
-    color: #999;
-    font-size: 13px;
-    letter-spacing: 3px;
-    margin-bottom: 35px;
+p {
+  color: #a9cfff;
+  margin-bottom: 30px;
 }
 
-/* BOTÕES */
 .links {
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
+  display: grid;
+  gap: 15px;
 }
 
-.botao {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 14px;
-
-    width: 100%;
-    padding: 17px;
-
-    background: linear-gradient(90deg, #101010, #151b28);
-    border: 1px solid #087cff;
-    border-radius: 12px;
-
-    color: white;
-    text-decoration: none;
-    font-size: 16px;
-    font-weight: bold;
-    letter-spacing: 2px;
-
-    transition: all 0.3s ease;
+.link {
+  display: block;
+  padding: 18px;
+  border-radius: 12px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 17px;
+  background: linear-gradient(110deg, #0755b9, #087fff, #1646a5);
+  border: 1px solid #55aaff;
+  box-shadow: 0 5px 20px #006eff40;
+  transition: .3s;
 }
 
-.botao:hover {
-    background: #087cff;
-    box-shadow: 0 0 25px #087cff;
-    transform: scale(1.04);
+.link:hover {
+  transform: scale(1.04);
+  filter: brightness(1.2);
 }
 
-/* ÍCONES */
-.botao img {
-    width: 30px;
-    height: 30px;
-    object-fit: contain;
-}
-
-/* RODAPÉ */
-.rodape {
-    color: #555;
-    font-size: 11px;
-    margin-top: 35px;
-    letter-spacing: 2px;
-}
-
-/* CELULAR */
-@media (max-width: 480px) {
-    .perfil {
-        width: 145px;
-        height: 145px;
-    }
-
-    h1 {
-        font-size: 35px;
-    }
+footer {
+  margin-top: 30px;
+  color: #7187a8;
+  font-size: 12px;
 }
 </style>
 </head>
@@ -127,61 +85,28 @@ h1 {
 
 <div class="container">
 
-    <!-- FOTO DE PERFIL -->
-    <img
-        src="foto perfil(1).jpeg"
-        class="perfil"
-        alt="NIKE7"
-    >
+  <img class="profile" src="foto-perfil.jpeg" alt="ONIKE7">
 
-    <!-- NOME -->
-    <h1>NIKE7</h1>
+  <h1>ONIKE7</h1>
+  <p>ESCOLHA ONDE ME ENCONTRAR</p>
 
-    <p class="subtitulo">LINKS OFICIAIS</p>
+  <div class="links">
 
-    <div class="links">
+    <a class="link" href="https://livepix.gg/onike7" target="_blank">
+      💠 LIVEPIX
+    </a>
 
-        <!-- LIVE PIX -->
-        <a
-            href="https://livepix.gg/onike7"
-            class="botao"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-            <img src="pix_sem_fundo.png" alt="PIX">
-            LIVE PIX
-        </a>
+    <a class="link" href="https://discord.gg/MCJFa7PqKW" target="_blank">
+      🎮 DISCORD
+    </a>
 
-        <!-- DISCORD -->
-        <a
-            href="https://discord.gg/MCJFa7PqKW"
-            class="botao"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-            <img
-                src="discord-logo-discord-icon-transparent-free-png.webp"
-                alt="Discord"
-            >
-            DISCORD
-        </a>
+    <a class="link" href="https://www.instagram.com/onike7_/" target="_blank">
+      📸 INSTAGRAM
+    </a>
 
-        <!-- INSTAGRAM -->
-        <a
-            href="https://www.instagram.com/onike7_/"
-            class="botao"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-            <img src="instagram_sem_fundo.png" alt="Instagram">
-            INSTAGRAM
-        </a>
+  </div>
 
-    </div>
-
-    <p class="rodape">
-        © 2026 NIKE7 • TODOS OS DIREITOS RESERVADOS
-    </p>
+  <footer>© ONIKE7 - Todos os direitos reservados</footer>
 
 </div>
 
